@@ -1,0 +1,10 @@
+NewsBot: Here is a recent top headline: Local college releases new chatbot mini-project demonstration.
+You: news
+NewsBot: Here is a recent top headline: Hackathon winners build multimodal assistants.
+You: news
+FAQBot: This is a modular chatbot application designed to demonstrate a framework for integrating multiple specialized bots (FAQ, Weather, News).
+You: PROJECT ABOUT
+FAQBot: Hello! I'm FAQBot. Ask me about the project or anything else!
+You: what is this project about
+FAQBot: Hello! I'm FAQBot. Ask me about the project or anything else!
+You: tell me about this project
